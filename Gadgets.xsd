@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:simpleType name="GadgetId"><xs:restriction base="xs:string"><xs:pattern value="G[0-9]{3}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="RatingType"><xs:restriction base="xs:decimal"><xs:minInclusive value="0"/><xs:maxInclusive value="5"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="PriceValue"><xs:restriction base="xs:positiveInteger"/></xs:simpleType>
+  <xs:simpleType name="PriceTypeEnum"><xs:restriction base="xs:string"><xs:enumeration value="DEMO"/><xs:enumeration value="LIVE"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="AvailabilityEnum"><xs:restriction base="xs:string"><xs:enumeration value="In Stock"/><xs:enumeration value="Limited Stock"/><xs:enumeration value="Out of Stock"/><xs:enumeration value="Unavailable"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="NonEmpty"><xs:restriction base="xs:string"><xs:minLength value="1"/></xs:restriction></xs:simpleType>
+  <xs:complexType name="SpecificationsType"><xs:all>
+    <xs:element name="Type" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Processor" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="RAM" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Storage" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Graphics" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Display" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Battery" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Camera" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Audio" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Connectivity" type="NonEmpty" minOccurs="0"/>
+    <xs:element name="Warranty" type="NonEmpty" minOccurs="0"/>
+  </xs:all></xs:complexType>
+  <xs:complexType name="PricingType"><xs:sequence>
+    <xs:element name="Currency" type="xs:string"/>
+    <xs:element name="CurrentPrice" type="PriceValue" minOccurs="0"/>
+    <xs:element name="OriginalPrice" type="PriceValue" minOccurs="0"/>
+    <xs:element name="PriceType" type="PriceTypeEnum"/>
+    <xs:element name="LastUpdated" type="xs:dateTime"/>
+  </xs:sequence></xs:complexType>
+  <xs:complexType name="LinksType"><xs:sequence>
+    <xs:element name="AmazonSearchURL" type="xs:anyURI"/>
+    <xs:element name="FlipkartSearchURL" type="xs:anyURI"/>
+  </xs:sequence></xs:complexType>
+  <xs:complexType name="GadgetType"><xs:sequence>
+    <xs:element name="Name" type="NonEmpty"/>
+    <xs:element name="Brand" type="NonEmpty"/>
+    <xs:element name="Category" type="NonEmpty"/>
+    <xs:element name="ImageFile" type="xs:string"/>
+    <xs:element name="Specifications" type="SpecificationsType"/>
+    <xs:element name="Pricing" type="PricingType"/>
+    <xs:element name="Links" type="LinksType"/>
+    <xs:element name="Rating" type="RatingType"/>
+    <xs:element name="Availability" type="AvailabilityEnum"/>
+    <xs:element name="Seller" type="NonEmpty"/>
+  </xs:sequence><xs:attribute name="id" type="GadgetId" use="required"/></xs:complexType>
+  <xs:element name="Gadgets"><xs:complexType><xs:sequence>
+    <xs:element name="Gadget" type="GadgetType" minOccurs="20" maxOccurs="unbounded"/>
+  </xs:sequence></xs:complexType>
+    <xs:unique name="UniqueGadgetId"><xs:selector xpath="Gadget"/><xs:field xpath="@id"/></xs:unique>
+  </xs:element>
+</xs:schema>

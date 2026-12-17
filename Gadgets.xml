@@ -1,0 +1,661 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Gadgets xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Gadgets.xsd">
+  <Gadget id="G001">
+    <Name>Samsung Galaxy S24</Name>
+    <Brand>Samsung</Brand>
+    <Category>Smartphone</Category>
+    <ImageFile>images/G001.svg</ImageFile>
+    <Specifications>
+      <Processor>Exynos 2400 (India variant)</Processor>
+      <RAM>8GB</RAM>
+      <Storage>256GB</Storage>
+      <Display>6.2-inch FHD+ Dynamic AMOLED 2X, 120Hz</Display>
+      <Battery>4000mAh</Battery>
+      <Camera>50MP + 12MP + 10MP</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>69999</CurrentPrice>
+      <OriginalPrice>79999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Samsung+Galaxy+S24</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Samsung+Galaxy+S24</FlipkartSearchURL>
+    </Links>
+    <Rating>4.5</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G002">
+    <Name>Apple iPhone 15</Name>
+    <Brand>Apple</Brand>
+    <Category>Smartphone</Category>
+    <ImageFile>images/G002.svg</ImageFile>
+    <Specifications>
+      <Processor>Apple A16 Bionic</Processor>
+      <RAM>6GB</RAM>
+      <Storage>128GB</Storage>
+      <Display>6.1-inch Super Retina XDR OLED</Display>
+      <Battery>About 3349mAh</Battery>
+      <Camera>48MP + 12MP</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>66999</CurrentPrice>
+      <OriginalPrice>79900</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Apple+iPhone+15</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Apple+iPhone+15</FlipkartSearchURL>
+    </Links>
+    <Rating>4.6</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G003">
+    <Name>OnePlus 12</Name>
+    <Brand>OnePlus</Brand>
+    <Category>Smartphone</Category>
+    <ImageFile>images/G003.svg</ImageFile>
+    <Specifications>
+      <Processor>Snapdragon 8 Gen 3</Processor>
+      <RAM>12GB</RAM>
+      <Storage>256GB</Storage>
+      <Display>6.82-inch QHD+ LTPO AMOLED, 120Hz</Display>
+      <Battery>5400mAh</Battery>
+      <Camera>50MP + 48MP + 64MP (Hasselblad)</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>64999</CurrentPrice>
+      <OriginalPrice>69999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=OnePlus+12</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=OnePlus+12</FlipkartSearchURL>
+    </Links>
+    <Rating>4.5</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G004">
+    <Name>Xiaomi 14</Name>
+    <Brand>Xiaomi</Brand>
+    <Category>Smartphone</Category>
+    <ImageFile>images/G004.svg</ImageFile>
+    <Specifications>
+      <Processor>Snapdragon 8 Gen 3</Processor>
+      <RAM>12GB</RAM>
+      <Storage>512GB</Storage>
+      <Display>6.36-inch AMOLED, 120Hz</Display>
+      <Battery>4610mAh</Battery>
+      <Camera>50MP + 50MP + 50MP (Leica)</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>59999</CurrentPrice>
+      <OriginalPrice>69999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Xiaomi+14</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Xiaomi+14</FlipkartSearchURL>
+    </Links>
+    <Rating>4.4</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G005">
+    <Name>Google Pixel 8</Name>
+    <Brand>Google</Brand>
+    <Category>Smartphone</Category>
+    <ImageFile>images/G005.svg</ImageFile>
+    <Specifications>
+      <Processor>Google Tensor G3</Processor>
+      <RAM>8GB</RAM>
+      <Storage>128GB</Storage>
+      <Display>6.2-inch Actua OLED, 120Hz</Display>
+      <Battery>4575mAh</Battery>
+      <Camera>50MP + 12MP</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>55999</CurrentPrice>
+      <OriginalPrice>75999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Google+Pixel+8</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Google+Pixel+8</FlipkartSearchURL>
+    </Links>
+    <Rating>4.4</Rating>
+    <Availability>Limited Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G006">
+    <Name>Vivo V30</Name>
+    <Brand>Vivo</Brand>
+    <Category>Smartphone</Category>
+    <ImageFile>images/G006.svg</ImageFile>
+    <Specifications>
+      <Processor>Snapdragon 7 Gen 3</Processor>
+      <RAM>8GB</RAM>
+      <Storage>128GB</Storage>
+      <Display>6.78-inch AMOLED, 120Hz</Display>
+      <Battery>5000mAh</Battery>
+      <Camera>50MP + 50MP</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>33999</CurrentPrice>
+      <OriginalPrice>37999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Vivo+V30</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Vivo+V30</FlipkartSearchURL>
+    </Links>
+    <Rating>4.3</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G007">
+    <Name>Oppo Reno11 5G</Name>
+    <Brand>Oppo</Brand>
+    <Category>Smartphone</Category>
+    <ImageFile>images/G007.svg</ImageFile>
+    <Specifications>
+      <Processor>MediaTek Dimensity 7050</Processor>
+      <RAM>8GB</RAM>
+      <Storage>128GB</Storage>
+      <Display>6.7-inch curved AMOLED, 120Hz</Display>
+      <Battery>5000mAh</Battery>
+      <Camera>50MP + 32MP + 8MP</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>29999</CurrentPrice>
+      <OriginalPrice>37999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Oppo+Reno11+5G</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Oppo+Reno11+5G</FlipkartSearchURL>
+    </Links>
+    <Rating>4.2</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G008">
+    <Name>HP Pavilion 15</Name>
+    <Brand>HP</Brand>
+    <Category>Laptop</Category>
+    <ImageFile>images/G008.svg</ImageFile>
+    <Specifications>
+      <Processor>Intel Core i5-1335U</Processor>
+      <RAM>16GB</RAM>
+      <Storage>512GB SSD</Storage>
+      <Graphics>Intel Iris Xe</Graphics>
+      <Display>15.6-inch FHD IPS</Display>
+      <Battery>Up to about 8 hours (approx.)</Battery>
+      <Camera>720p HD webcam</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>62990</CurrentPrice>
+      <OriginalPrice>74999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=HP+Pavilion+15</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=HP+Pavilion+15</FlipkartSearchURL>
+    </Links>
+    <Rating>4.2</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G009">
+    <Name>Dell Inspiron 15</Name>
+    <Brand>Dell</Brand>
+    <Category>Laptop</Category>
+    <ImageFile>images/G009.svg</ImageFile>
+    <Specifications>
+      <Processor>Intel Core i5-1235U</Processor>
+      <RAM>16GB</RAM>
+      <Storage>512GB SSD</Storage>
+      <Graphics>Intel Iris Xe</Graphics>
+      <Display>15.6-inch FHD 120Hz</Display>
+      <Battery>54Wh</Battery>
+      <Camera>720p webcam</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>55990</CurrentPrice>
+      <OriginalPrice>66000</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Dell+Inspiron+15</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Dell+Inspiron+15</FlipkartSearchURL>
+    </Links>
+    <Rating>4.1</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G010">
+    <Name>Lenovo IdeaPad Slim 3</Name>
+    <Brand>Lenovo</Brand>
+    <Category>Laptop</Category>
+    <ImageFile>images/G010.svg</ImageFile>
+    <Specifications>
+      <Processor>AMD Ryzen 5 7520U</Processor>
+      <RAM>16GB LPDDR5 (soldered)</RAM>
+      <Storage>512GB SSD</Storage>
+      <Graphics>AMD Radeon 610M</Graphics>
+      <Display>15.6-inch FHD</Display>
+      <Battery>50Wh</Battery>
+      <Camera>720p webcam</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>38990</CurrentPrice>
+      <OriginalPrice>59890</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Lenovo+IdeaPad+Slim+3</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Lenovo+IdeaPad+Slim+3</FlipkartSearchURL>
+    </Links>
+    <Rating>4.1</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G011">
+    <Name>ASUS Vivobook 15</Name>
+    <Brand>ASUS</Brand>
+    <Category>Laptop</Category>
+    <ImageFile>images/G011.svg</ImageFile>
+    <Specifications>
+      <Processor>Intel Core i5-1235U</Processor>
+      <RAM>16GB</RAM>
+      <Storage>512GB SSD</Storage>
+      <Graphics>Intel Iris Xe</Graphics>
+      <Display>15.6-inch FHD</Display>
+      <Battery>42Wh</Battery>
+      <Camera>720p webcam</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>44990</CurrentPrice>
+      <OriginalPrice>62990</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=ASUS+Vivobook+15</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=ASUS+Vivobook+15</FlipkartSearchURL>
+    </Links>
+    <Rating>4.2</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G012">
+    <Name>Acer Aspire 5</Name>
+    <Brand>Acer</Brand>
+    <Category>Laptop</Category>
+    <ImageFile>images/G012.svg</ImageFile>
+    <Specifications>
+      <Processor>Intel Core i5-13420H</Processor>
+      <RAM>16GB</RAM>
+      <Storage>512GB SSD</Storage>
+      <Graphics>Intel UHD Graphics</Graphics>
+      <Display>15.6-inch FHD IPS</Display>
+      <Battery>50Wh</Battery>
+      <Camera>720p webcam</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>49990</CurrentPrice>
+      <OriginalPrice>64999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Acer+Aspire+5</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Acer+Aspire+5</FlipkartSearchURL>
+    </Links>
+    <Rating>4.1</Rating>
+    <Availability>Limited Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G013">
+    <Name>Apple MacBook Air M2</Name>
+    <Brand>Apple</Brand>
+    <Category>Laptop</Category>
+    <ImageFile>images/G013.svg</ImageFile>
+    <Specifications>
+      <Processor>Apple M2 (8-core CPU)</Processor>
+      <RAM>8GB unified</RAM>
+      <Storage>256GB SSD</Storage>
+      <Graphics>8-core Apple GPU</Graphics>
+      <Display>13.6-inch Liquid Retina</Display>
+      <Battery>Up to 18 hours video playback (Apple claim)</Battery>
+      <Camera>1080p FaceTime HD</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>99900</CurrentPrice>
+      <OriginalPrice>114900</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Apple+MacBook+Air+M2</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Apple+MacBook+Air+M2</FlipkartSearchURL>
+    </Links>
+    <Rating>4.7</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G014">
+    <Name>Sony WH-1000XM5</Name>
+    <Brand>Sony</Brand>
+    <Category>Wireless Headphones</Category>
+    <ImageFile>images/G014.svg</ImageFile>
+    <Specifications>
+      <Type>Over-ear, wireless, active noise cancelling</Type>
+      <Connectivity>Bluetooth 5.2</Connectivity>
+      <Battery>Up to 30 hours</Battery>
+      <Audio>30mm drivers, LDAC support</Audio>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>26990</CurrentPrice>
+      <OriginalPrice>34990</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Sony+WH-1000XM5</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Sony+WH-1000XM5</FlipkartSearchURL>
+    </Links>
+    <Rating>4.6</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G015">
+    <Name>Apple AirPods Pro (2nd generation)</Name>
+    <Brand>Apple</Brand>
+    <Category>Earbuds</Category>
+    <ImageFile>images/G015.svg</ImageFile>
+    <Specifications>
+      <Type>In-ear true wireless, active noise cancelling</Type>
+      <Connectivity>Bluetooth 5.3, USB-C case</Connectivity>
+      <Battery>Up to 6 hours per charge (ANC on)</Battery>
+      <Audio>Apple H2 chip, Adaptive Audio</Audio>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>24900</CurrentPrice>
+      <OriginalPrice>26900</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Apple+AirPods+Pro+%282nd+generation%29</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Apple+AirPods+Pro+%282nd+generation%29</FlipkartSearchURL>
+    </Links>
+    <Rating>4.7</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G016">
+    <Name>JBL Flip 6</Name>
+    <Brand>JBL</Brand>
+    <Category>Bluetooth Speaker</Category>
+    <ImageFile>images/G016.svg</ImageFile>
+    <Specifications>
+      <Type>Portable Bluetooth speaker, IP67</Type>
+      <Connectivity>Bluetooth 5.1</Connectivity>
+      <Battery>Up to 12 hours</Battery>
+      <Audio>2-way speaker system</Audio>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>9999</CurrentPrice>
+      <OriginalPrice>14999</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=JBL+Flip+6</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=JBL+Flip+6</FlipkartSearchURL>
+    </Links>
+    <Rating>4.5</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G017">
+    <Name>HyperX Cloud II Gaming Headset</Name>
+    <Brand>HyperX</Brand>
+    <Category>Gaming Headset</Category>
+    <ImageFile>images/G017.svg</ImageFile>
+    <Specifications>
+      <Type>Over-ear wired gaming headset</Type>
+      <Connectivity>USB sound card and 3.5mm</Connectivity>
+      <Battery>Not applicable (wired)</Battery>
+      <Audio>53mm drivers, 7.1 virtual surround</Audio>
+      <Warranty>2 years manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>6999</CurrentPrice>
+      <OriginalPrice>9499</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=HyperX+Cloud+II+Gaming+Headset</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=HyperX+Cloud+II+Gaming+Headset</FlipkartSearchURL>
+    </Links>
+    <Rating>4.5</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G018">
+    <Name>Samsung HW-B450 Soundbar</Name>
+    <Brand>Samsung</Brand>
+    <Category>Soundbar</Category>
+    <ImageFile>images/G018.svg</ImageFile>
+    <Specifications>
+      <Type>2.1 channel soundbar with wireless subwoofer</Type>
+      <Connectivity>HDMI ARC, Bluetooth, Optical</Connectivity>
+      <Battery>Mains powered</Battery>
+      <Audio>300W, Dolby Digital</Audio>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>14990</CurrentPrice>
+      <OriginalPrice>19990</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Samsung+HW-B450+Soundbar</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Samsung+HW-B450+Soundbar</FlipkartSearchURL>
+    </Links>
+    <Rating>4.3</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G019">
+    <Name>Apple Watch SE (2nd generation)</Name>
+    <Brand>Apple</Brand>
+    <Category>Smartwatch</Category>
+    <ImageFile>images/G019.svg</ImageFile>
+    <Specifications>
+      <Type>Smartwatch, GPS, 40mm</Type>
+      <Processor>Apple S8 SiP</Processor>
+      <Display>Retina LTPO OLED</Display>
+      <Battery>Up to 18 hours</Battery>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>29900</CurrentPrice>
+      <OriginalPrice>32900</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Apple+Watch+SE+%282nd+generation%29</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Apple+Watch+SE+%282nd+generation%29</FlipkartSearchURL>
+    </Links>
+    <Rating>4.5</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G020">
+    <Name>Samsung Crystal 4K 43-inch Smart TV</Name>
+    <Brand>Samsung</Brand>
+    <Category>Smart TV</Category>
+    <ImageFile>images/G020.svg</ImageFile>
+    <Specifications>
+      <Type>43-inch 4K UHD Smart TV</Type>
+      <Processor>Crystal 4K Processor</Processor>
+      <Display>43-inch UHD, 60Hz</Display>
+      <Connectivity>HDMI, USB, Wi-Fi, Bluetooth</Connectivity>
+      <Battery>Mains powered</Battery>
+      <Warranty>1 year comprehensive, 1 year on panel</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>29990</CurrentPrice>
+      <OriginalPrice>42900</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Samsung+Crystal+4K+43-inch+Smart+TV</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Samsung+Crystal+4K+43-inch+Smart+TV</FlipkartSearchURL>
+    </Links>
+    <Rating>4.3</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G021">
+    <Name>Apple iPad (10th generation)</Name>
+    <Brand>Apple</Brand>
+    <Category>Tablet</Category>
+    <ImageFile>images/G021.svg</ImageFile>
+    <Specifications>
+      <Type>10.9-inch Wi-Fi tablet</Type>
+      <Processor>Apple A14 Bionic</Processor>
+      <RAM>4GB</RAM>
+      <Storage>64GB</Storage>
+      <Display>10.9-inch Liquid Retina</Display>
+      <Battery>Up to 10 hours</Battery>
+      <Camera>12MP rear, 12MP front</Camera>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>34900</CurrentPrice>
+      <OriginalPrice>39900</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Apple+iPad+%2810th+generation%29</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Apple+iPad+%2810th+generation%29</FlipkartSearchURL>
+    </Links>
+    <Rating>4.6</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G022">
+    <Name>Amazon Echo Dot (5th generation)</Name>
+    <Brand>Amazon</Brand>
+    <Category>Smart Home Device</Category>
+    <ImageFile>images/G022.svg</ImageFile>
+    <Specifications>
+      <Type>Smart speaker with Alexa</Type>
+      <Connectivity>Wi-Fi, Bluetooth</Connectivity>
+      <Battery>Mains powered</Battery>
+      <Audio>1.73-inch front-firing speaker</Audio>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>5499</CurrentPrice>
+      <OriginalPrice>6499</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Amazon+Echo+Dot+%285th+generation%29</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Amazon+Echo+Dot+%285th+generation%29</FlipkartSearchURL>
+    </Links>
+    <Rating>4.4</Rating>
+    <Availability>In Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+  <Gadget id="G023">
+    <Name>Sony PlayStation 5 Slim (Disc)</Name>
+    <Brand>Sony</Brand>
+    <Category>Gaming Console</Category>
+    <ImageFile>images/G023.svg</ImageFile>
+    <Specifications>
+      <Type>Gaming console with disc drive</Type>
+      <Processor>AMD Zen 2, 8 cores</Processor>
+      <RAM>16GB GDDR6</RAM>
+      <Storage>1TB SSD</Storage>
+      <Graphics>AMD RDNA 2 GPU</Graphics>
+      <Warranty>1 year manufacturer warranty</Warranty>
+    </Specifications>
+    <Pricing>
+      <Currency>INR</Currency>
+      <CurrentPrice>49990</CurrentPrice>
+      <OriginalPrice>54990</OriginalPrice>
+      <PriceType>DEMO</PriceType>
+      <LastUpdated>2026-12-17T12:00:00</LastUpdated>
+    </Pricing>
+    <Links>
+      <AmazonSearchURL>https://www.amazon.in/s?k=Sony+PlayStation+5+Slim+%28Disc%29</AmazonSearchURL>
+      <FlipkartSearchURL>https://www.flipkart.com/search?q=Sony+PlayStation+5+Slim+%28Disc%29</FlipkartSearchURL>
+    </Links>
+    <Rating>4.7</Rating>
+    <Availability>Limited Stock</Availability>
+    <Seller>Amazon.in / Flipkart (search links)</Seller>
+  </Gadget>
+</Gadgets>
